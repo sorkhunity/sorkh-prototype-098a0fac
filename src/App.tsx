@@ -64,13 +64,6 @@ export default function App() {
   const [contentList, setContentList] = useState<ContentItem[]>([]);
   const [contentModalOpen, setContentModalOpen] = useState(false);
   const [editingContent, setEditingContent] = useState<ContentItem | null>(null);
-  const [contentTitle, setContentTitle] = useState('');
-  const [contentBody, setContentBody] = useState('');
-  const [contentKind, setContentKind] = useState<'text' | 'image' | 'video'>('text');
-  const [contentStatus, setContentStatus] = useState<'draft' | 'published'>('published');
-  const [mediaFile, setMediaFile] = useState<File | null>(null);
-  const [contentSaving, setContentSaving] = useState(false);
-  const [contentTitle, setContentTitle] = useState('');
   const [contentBody, setContentBody] = useState('');
   const [contentKind, setContentKind] = useState<'text' | 'image' | 'video'>('text');
   const [contentStatus, setContentStatus] = useState<'draft' | 'published'>('published');
