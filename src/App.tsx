@@ -61,7 +61,15 @@ export default function App() {
   // Admin Data
   const [adminUsers, setAdminUsers] = useState<UserProfile[]>([]);
   const [adminPurchases, setAdminPurchases] = useState<PlanRequest[]>([]);
-  const [adminContent, setAdminContent] = useState<ContentItem[]>([]);
+  const [contentList, setContentList] = useState<ContentItem[]>([]);
+  const [contentModalOpen, setContentModalOpen] = useState(false);
+  const [editingContent, setEditingContent] = useState<ContentItem | null>(null);
+  const [contentTitle, setContentTitle] = useState('');
+  const [contentBody, setContentBody] = useState('');
+  const [contentKind, setContentKind] = useState<'text' | 'image' | 'video'>('text');
+  const [contentStatus, setContentStatus] = useState<'draft' | 'published'>('published');
+  const [mediaFile, setMediaFile] = useState<File | null>(null);
+  const [contentSaving, setContentSaving] = useState(false);
   const [contentTitle, setContentTitle] = useState('');
   const [contentBody, setContentBody] = useState('');
   const [contentKind, setContentKind] = useState<'text' | 'image' | 'video'>('text');
@@ -237,7 +245,7 @@ export default function App() {
       quantity: orderQuantity,
       unit_price: selectedProductForOrder.price_per_kg,
       total_price: totalPrice,
-      status: 'در حال بررسی',
+      status: 'pending',
       buyer_name: currentUser.name || 'مشتری بازار',
       buyer_phone: currentUser.profile?.phone || '09120000000'
     };
