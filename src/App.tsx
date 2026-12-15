@@ -262,7 +262,7 @@ export default function App() {
     setAiResponse('');
     try {
       const answer = await ai.generate(
-        `شما مشاور هوشمند بازار آهن و فولاد شاداب (تهران) هستید. به پرسش زیر با دقت، لحن حرفه‌ای بازاری، قیمت‌های تقریبی بازار آهن تهران (تومان) و راهنمایی خرید پاسخ دهید: "${aiPrompt}"`
+        `شما مشاور هوشمند بازار آهن و فولاد تیمچه آهن (تهران) هستید. به پرسش زیر با دقت، لحن حرفه‌ای بازاری، قیمت‌های تقریبی بازار آهن تهران (تومان) و راهنمایی خرید پاسخ دهید: "${aiPrompt}"`
       );
       setAiResponse(answer);
     } catch (err) {
@@ -300,8 +300,8 @@ export default function App() {
             </div>
             <div>
               <h1 className="text-xl font-bold text-white tracking-tight flex items-center gap-2">
-                بازار آهن شاداب
-                <span className="text-xs bg-[#E06D2D]/30 text-[#2B3A42] px-2 py-0.5 rounded-full border border-[#E06D2D]/50 font-normal">پلتفرم تخصصی فولاد</span>
+                تیمچه آهن
+                <span className="text-xs bg-[#E06D2D]/30 text-[#F4F5F6] px-2 py-0.5 rounded-full border border-[#E06D2D]/50 font-normal">پلتفرم تخصصی فولاد</span>
               </h1>
               <p className="text-xs text-[#F4F5F6]/70">مرکز مبادلات آنلاین آهن‌آلات و پروفیل تهران</p>
             </div>
@@ -355,7 +355,7 @@ export default function App() {
             {!currentUser ? (
               <button
                 onClick={() => { setAuthMode('login'); setAuthModalOpen(true); }}
-                className="flex items-center gap-2 bg-[#E06D2D] hover:bg-[#E06D2D] text-white px-5 py-2.5 rounded-xl font-medium text-sm shadow-lg transition-all"
+                className="flex items-center gap-2 bg-[#E06D2D] hover:bg-[#E06D2D]/90 text-white px-5 py-2.5 rounded-xl font-medium text-sm shadow-lg transition-all"
               >
                 <LogIn className="w-4 h-4" />
                 ورود / ثبت‌نام
@@ -365,13 +365,9 @@ export default function App() {
                 onClick={() => setProfileModalOpen(true)}
                 className="flex items-center gap-2.5 bg-white/10 hover:bg-white/15 px-4 py-2 rounded-xl border border-white/15 transition-all text-sm font-medium text-white"
               >
-                <div className="w-8 h-8 rounded-full bg-[#E06D2D] flex items-center justify-center font-bold text-white text-xs">
-                  {currentUser.name?.[0] || 'ک'}
-                </div>
-                <div className="text-start hidden sm:block">
-                  <p className="font-semibold text-xs text-white">{currentUser.name}</p>
-                  <p className="text-[10px] text-[#E06D2D]">{currentUser.role === 'owner' ? 'مدیر کل بازار' : 'عضو صنف'}</p>
-                </div>
+                <User className="w-4 h-4 text-[#E06D2D]" />
+                <span className="font-semibold text-xs text-white">{currentUser.name}</span>
+                <span className="text-[10px] bg-[#E06D2D]/20 text-[#E06D2D] px-2 py-0.5 rounded-md">پروفایل</span>
               </button>
             )}
           </div>
