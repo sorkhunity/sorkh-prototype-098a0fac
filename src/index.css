@@ -2,52 +2,41 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
 :root {
-  --color-primary-60: #2B3A42;
-  --color-secondary-30: #E06D2D;
-  --color-accent-10: #F4F5F6;
-  --bg-main: #F4F5F6;
-  --surface: #FFFFFF;
-  --text-main: #2B3A42;
-  --text-muted: #E06D2D;
-  --border-color: #F4F5F6;
+  --color-dominant: #2B3A42;
+  --color-secondary: #E06D2D;
+  --color-accent: #F4F5F6;
+  --color-neutral: #F4F5F6;
 }
 
-body {
-  background-color: var(--bg-main);
-  color: var(--text-main);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  direction: rtl;
-  text-align: right;
-  margin: 0;
-  padding: 0;
-}
+.bg-dominant { background-color: #2B3A42; }
+.text-dominant { color: #2B3A42; }
+.border-dominant { border-color: #2B3A42; }
 
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-::-webkit-scrollbar-track {
-  background: #F4F5F6;
-}
-::-webkit-scrollbar-thumb {
-  background: #F4F5F6;
-  border-radius: 3px;
-}
-
-.bg-primary-dark { background-color: #2B3A42; }
-.text-primary-dark { color: #2B3A42; }
 .bg-secondary-orange { background-color: #E06D2D; }
 .text-secondary-orange { color: #E06D2D; }
 .border-secondary-orange { border-color: #E06D2D; }
 .bg-neutral-surface { background-color: #F4F5F6; }
 
 body {
-  background-color: var(--color-neutral);
-  color: var(--color-dominant);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #2B3A42;
+  background-image: linear-gradient(rgba(43, 58, 66, 0.94), rgba(43, 58, 66, 0.94)), url("./assets/user-image-4824d652831e419b89464a9aa3ae19ec-1.ts");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #F4F5F6;
+  font-family: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   direction: rtl;
   text-align: right;
+  min-height: 100dvh;
+  line-height: 1.8;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Vazirmatn', sans-serif;
+  letter-spacing: -0.025em;
 }
 
 /* Custom scrollbar */
@@ -56,12 +45,12 @@ body {
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #F4F5F6;
+  background: rgba(43, 58, 66, 0.9);
 }
 ::-webkit-scrollbar-thumb {
-  background: #F4F5F6;
+  background: #E06D2D;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #E06D2D;
+  background: #f4f5f6;
 }
