@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { db, auth } from './lib/db-local';
 import { SteelProduct, Workshop, OrderItem, UserProfile, PlanRequest, ContentItem } from './lib/types';
 import userPhoto_1e419b89464a9aa3ae19ec_1 from "./assets/user-image-4824d652831e419b89464a9aa3ae19ec-1";
+import userImage1 from "./assets/user-image-38c905e43cb04ebd962fee3faba2684e-1";
 import { 
   Building2, ShoppingCart, Shield, User, LogIn, LogOut, Search, Plus, Trash2, Edit2, CheckCircle2, 
   XCircle, Clock, Sparkles, TrendingUp, AlertTriangle, ArrowRight, FileText, Upload, RefreshCw, 
