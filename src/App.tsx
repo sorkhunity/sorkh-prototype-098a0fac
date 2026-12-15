@@ -1,3 +1,4 @@
+import OrganizationServices from "./components/OrganizationServices";
 import React, { useState, useEffect } from 'react';
 import { db, auth } from './lib/db-local';
 import { SteelProduct, Workshop, OrderItem, UserProfile, PlanRequest, ContentItem } from './lib/types';
@@ -375,7 +376,8 @@ export default function App() {
             )}
           </div>
         </div>
-      </header>
+      <OrganizationServices business={"بازار مجازی فروش آهن"} />
+</header>
 
       {/* Main Content Body */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
