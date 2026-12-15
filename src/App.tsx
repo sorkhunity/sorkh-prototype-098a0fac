@@ -11,7 +11,7 @@ import {
 const WORKSHOPS_DATA: Workshop[] = [
   { id: 'w1', name: 'کارگاه فولاد پایتخت', alley: 'راهروی اول غربی', owner_name: 'حاج رضا کریمی', phone: '021-33981122', specialty: 'میلگرد آجدار A3 و A4', image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg', rating: 4.9, verified: true },
   { id: 'w2', name: 'آهن‌آلات صنعت‌گستر', alley: 'راهروی دوم شرقی', owner_name: 'مهندس علیرضا ناصری', phone: '021-33945566', specialty: 'ورق سیاه، گالوانیزه و روغنی', image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg', rating: 4.7, verified: true },
-  { id: 'w3', name: 'لوله‌وبست مرکزی تهران', alley: 'بازار آهنان پلاک ۴۲', owner_name: 'محسن رحمانی', phone: '021-33998877', specialty: 'لوله مانیسمان و درزدار صنعتی', image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg', rating: 4.8, verified: true },
+  { id: 'w3', name: 'لوله‌وبست مرکزی', alley: 'بازار آهنان پلاک ۴۲', owner_name: 'محسن رحمانی', phone: '021-33998877', specialty: 'لوله مانیسمان و درزدار صنعتی', image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg', rating: 4.8, verified: true },
 ];
 
 const INITIAL_PRODUCTS: Omit<SteelProduct, 'id'>[] = [
@@ -19,7 +19,7 @@ const INITIAL_PRODUCTS: Omit<SteelProduct, 'id'>[] = [
   { name: 'میلگرد ۱۶ راد همدان', category: 'میلگرد', workshop_id: 'w1', workshop_name: 'کارگاه فولاد پایتخت', price_per_kg: 31800, unit: 'کیلوگرم', status: 'موجود در انبار', grade: 'A3', weight_per_unit: 1.58 },
   { name: 'ورق سیاه مبارکه ضخامت ۲ میلی‌متر', category: 'ورق', workshop_id: 'w2', workshop_name: 'آهن‌آلات صنعت‌گستر', price_per_kg: 39200, unit: 'کیلوگرم', status: 'موجود در انبار', grade: 'ST37', weight_per_unit: 15.6 },
   { name: 'ورق گالوانیزه کاشان عرض ۱ متر', category: 'ورق', workshop_id: 'w2', workshop_name: 'آهن‌آلات صنعت‌گستر', price_per_kg: 44500, unit: 'کیلوگرم', status: 'استعلامی', grade: 'ST52' },
-  { name: 'لوله مانیسمان رده ۴۰ سایز ۲ اینچ', category: 'لوله', workshop_id: 'w3', workshop_name: 'لوله‌وبست مرکزی تهران', price_per_kg: 52000, unit: 'شاخه', status: 'موجود در انبار', grade: 'A53', weight_per_unit: 14.2 },
+  { name: 'لوله مانیسمان رده ۴۰ سایز ۲ اینچ', category: 'لوله', workshop_id: 'w3', workshop_name: 'لوله‌وبست مرکزی', price_per_kg: 52000, unit: 'شاخه', status: 'موجود در انبار', grade: 'A53', weight_per_unit: 14.2 },
   { name: 'نبشی ناودانی ۵ فابریک اصفهان', category: 'نبشی و ناودانی', workshop_id: 'w1', workshop_name: 'کارگاه فولاد پایتخت', price_per_kg: 34000, unit: 'کیلوگرم', status: 'موجود در انبار', grade: 'ST37', weight_per_unit: 8.5 }
 ];
 
@@ -303,7 +303,7 @@ export default function App() {
                 تیمچه آهن
                 <span className="text-xs bg-[#E06D2D]/30 text-[#F4F5F6] px-2 py-0.5 rounded-full border border-[#E06D2D]/50 font-normal">پلتفرم تخصصی فولاد</span>
               </h1>
-              <p className="text-xs text-[#F4F5F6]/70">مرکز مبادلات آنلاین آهن‌آلات و پروفیل تهران</p>
+              <p className="text-xs text-[#F4F5F6]/70">مرکز مبادلات آنلاین آهن‌آلات و پروفیل</p>
             </div>
           </div>
 
@@ -394,7 +394,7 @@ export default function App() {
               <div className="relative z-10 p-8 sm:p-12 max-w-2xl space-y-4">
                 <div className="inline-flex items-center gap-2 bg-[#E06D2D]/20 text-[#2B3A42] px-3 py-1 rounded-full text-xs font-semibold border border-[#E06D2D]/40">
                   <TrendingUp className="w-3.5 h-3.5" />
-                  به‌روزترین نرخ‌های لحظه‌ای بازار آهن تهران
+                  به‌روزترین نرخ‌های لحظه‌ای بازار آهن
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
                   مرجع مطمئن خرید و استعلام مقاطع فولادی
