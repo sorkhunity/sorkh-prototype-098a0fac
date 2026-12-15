@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { db, auth } from './lib/db-local';
 import { SteelProduct, Workshop, OrderItem, UserProfile, PlanRequest, ContentItem } from './lib/types';
 import { 
+import userPhoto_1e419b89464a9aa3ae19ec_1 from "./assets/user-image-4824d652831e419b89464a9aa3ae19ec-1";
   Building2, ShoppingCart, Shield, User, LogIn, LogOut, Search, Plus, Trash2, Edit2, CheckCircle2, 
   XCircle, Clock, Sparkles, TrendingUp, AlertTriangle, ArrowRight, FileText, Upload, RefreshCw, 
   HelpCircle, ChevronDown, Check, Lock, Users, DollarSign, Layers, Wrench
@@ -385,11 +386,7 @@ export default function App() {
             {/* Hero Banner with Image */}
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10 bg-gradient-to-r from-[#2B3A42] to-[#2B3A42]">
               <div className="absolute inset-0 opacity-30 mix-blend-overlay">
-                <img 
-                  src="/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg" 
-                  alt="آهن آلات بازار شاداب" 
-                  className="w-full h-full object-cover"
-                />
+                <img src={userPhoto_1e419b89464a9aa3ae19ec_1} alt="Image" className="w-full h-full object-cover object-contain" />
               </div>
               <div className="relative z-10 p-8 sm:p-12 max-w-2xl space-y-4">
                 <div className="inline-flex items-center gap-2 bg-[#E06D2D]/20 text-[#2B3A42] px-3 py-1 rounded-full text-xs font-semibold border border-[#E06D2D]/40">
